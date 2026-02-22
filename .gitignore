@@ -1,0 +1,4 @@
+*.exe
+test-*
+ultralog-exporter
+log-writer
