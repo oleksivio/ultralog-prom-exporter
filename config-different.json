@@ -1,0 +1,17 @@
+[
+  {
+    "name": "user_activity",
+    "match_regex": "User",
+    "group_regex": "User (\\w+)"
+  },
+  {
+    "name": "request_ids",
+    "match_regex": "request",
+    "group_regex": "(\\d+)"
+  },
+  {
+    "name": "error_types",
+    "match_regex": "ERROR",
+    "group_regex": "ERROR: (\\w+)"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "scenario_cleanup",
+    "match_regex": "Удаление будет отложено"
+  },
+  {
+    "name": "route_found",
+    "match_regex": "Маршрут найден"
+  },
+  {
+    "name": "log_level",
+    "match_regex": "\"level\":\"(DEBUG|INFO|WARN|ERROR)\"",
+    "group_regex": "\"level\":\"(DEBUG|INFO|WARN|ERROR)\""
+  },
+  {
+    "name": "scenario_id",
+    "match_regex": "с id \\d+",
+    "group_regex": "с id (\\d+)"
+  }
+]
